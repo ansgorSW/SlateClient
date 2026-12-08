@@ -1,0 +1,74 @@
+{
+ "capes": [
+  {
+   "id": "slate",
+   "name": "Slate",
+   "kind": "Pixel",
+   "file": "assets/cosmetics/capes/slate.png",
+   "frames": 1,
+   "fps": 0
+  },
+  {
+   "id": "ember",
+   "name": "Ember",
+   "kind": "Pixel",
+   "file": "assets/cosmetics/capes/ember.png",
+   "frames": 1,
+   "fps": 0
+  },
+  {
+   "id": "glacier",
+   "name": "Glacier",
+   "kind": "Pixel",
+   "file": "assets/cosmetics/capes/glacier.png",
+   "frames": 1,
+   "fps": 0
+  },
+  {
+   "id": "dusk",
+   "name": "Dusk",
+   "kind": "HD",
+   "file": "assets/cosmetics/capes/dusk.png",
+   "frames": 1,
+   "fps": 0
+  },
+  {
+   "id": "nebula",
+   "name": "Nebula",
+   "kind": "HD",
+   "file": "assets/cosmetics/capes/nebula.png",
+   "frames": 1,
+   "fps": 0
+  },
+  {
+   "id": "pulse",
+   "name": "Pulse",
+   "kind": "Pixel · animiert",
+   "file": "assets/cosmetics/capes/pulse.png",
+   "frames": 10,
+   "fps": 8
+  },
+  {
+   "id": "aurora",
+   "name": "Aurora",
+   "kind": "HD · animiert",
+   "file": "assets/cosmetics/capes/aurora.png",
+   "frames": 12,
+   "fps": 10
+  }
+ ],
+ "wings": [
+  {
+   "id": "seraph",
+   "name": "Seraph",
+   "model": "assets/cosmetics/wings/seraph.json",
+   "texture": "assets/cosmetics/wings/seraph.png"
+  },
+  {
+   "id": "shard",
+   "name": "Shard",
+   "model": "assets/cosmetics/wings/shard.json",
+   "texture": "assets/cosmetics/wings/shard.png"
+  }
+ ]
+}

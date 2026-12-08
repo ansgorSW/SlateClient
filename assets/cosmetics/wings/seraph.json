@@ -1,0 +1,95 @@
+{
+ "format_version": "26.3",
+ "credit": "Slate Client",
+ "texture_size": [
+  128,
+  64
+ ],
+ "textures": {
+  "1": "seraph.png"
+ },
+ "elements": [
+  {
+   "from": [
+    8.6,
+    1,
+    9.2
+   ],
+   "to": [
+    28.6,
+    21,
+    9.2
+   ],
+   "rotation": {
+    "angle": -22.5,
+    "axis": "y",
+    "origin": [
+     8.6,
+     8,
+     9.2
+    ]
+   },
+   "faces": {
+    "north": {
+     "uv": [
+      64,
+      0,
+      0,
+      64
+     ],
+     "texture": "#1"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      64,
+      64
+     ],
+     "texture": "#1"
+    }
+   }
+  },
+  {
+   "from": [
+    8.6,
+    7.4,
+    9.8
+   ],
+   "to": [
+    22.6,
+    21.4,
+    9.8
+   ],
+   "rotation": {
+    "angle": -22.5,
+    "axis": "y",
+    "origin": [
+     8.6,
+     8,
+     9.2
+    ]
+   },
+   "faces": {
+    "north": {
+     "uv": [
+      109,
+      0,
+      64,
+      45
+     ],
+     "texture": "#1"
+    },
+    "south": {
+     "uv": [
+      64,
+      0,
+      109,
+      45
+     ],
+     "texture": "#1"
+    }
+   }
+  }
+ ]
+}
