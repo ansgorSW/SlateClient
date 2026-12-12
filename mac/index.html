@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Slate für Mac installieren – Slate Client</title>
+  <meta name="description" content="So installierst du den Slate Launcher auf deinem Mac: per Download mit Anleitung oder mit einem Terminal-Befehl.">
+  <meta name="theme-color" content="#0c0d10">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 16'%3E%3Cpath d='M0 16 8 4l4 6 5-10 9 16z' fill='%23b49bff'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..700&family=Geist:wght@400;500;600&family=Geist+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+
+<header class="nav scrolled">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Slate – Startseite">
+      <svg viewBox="0 0 26 16" aria-hidden="true"><defs><linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#d9c8ff"/><stop offset="1" stop-color="#9a74f5"/></linearGradient></defs><path d="M0 16 8 4l4 6 5-10 9 16z" fill="url(#lg)"/></svg>
+      Slate
+    </a>
+    <nav class="nav-links" aria-label="Seiten">
+      <a href="../index.html#features">Features</a>
+      <a href="../index.html#cosmetics">Cosmetics</a>
+      <a href="../index.html#emotes">Emotes</a>
+      <a href="../Shop.html">Code einlösen</a>
+    </nav>
+    <div class="nav-right">
+      <a class="btn small" href="https://discord.gg/98r9x637jv" target="_blank" rel="noopener">Discord</a>
+      <a class="btn small primary" href="../index.html#download">Download</a>
+    </div>
+  </div>
+</header>
+
+<main class="mac-page">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-num">Download · macOS</div>
+      <div>
+        <h2>Slate auf dem Mac.</h2>
+        <p>Der Slate Launcher läuft auf jedem Mac ab macOS 11, mit Apple-Chip (M1 und neuer) und mit Intel. Such dir einen der beiden Wege aus, beide dauern etwa eine Minute.</p>
+      </div>
+    </div>
+
+    <div class="mac-choice">
+      <a class="panel choice" href="#terminal">
+        <span class="status soon"><i></i>Am schnellsten</span>
+        <h3>Mit Terminal-Befehl</h3>
+        <p class="panel-text">Eine Zeile kopieren, einfügen, fertig. Keine Sicherheitsabfrage.</p>
+        <span class="mono">3 Schritte →</span>
+      </a>
+      <a class="panel choice" href="#datei">
+        <span class="status"><i></i>Klassisch</span>
+        <h3>Datei herunterladen</h3>
+        <p class="panel-text">Die .dmg laden und den Launcher einmalig in den Einstellungen freigeben.</p>
+        <span class="mono">5 Schritte →</span>
+      </a>
+    </div>
+
+    <!-- ============================================== Weg 1: Terminal -->
+    <section class="mac-way" id="terminal" aria-labelledby="t-title">
+      <div class="way-head">
+        <span class="mono">Weg 1</span>
+        <h3 id="t-title">Mit Terminal-Befehl installieren</h3>
+      </div>
+
+      <ol class="steps">
+        <li>
+          <div class="step-text">
+            <h4>Terminal öffnen</h4>
+            <p>Drück <kbd>⌘</kbd> + <kbd>Leertaste</kbd>, tipp <b>Terminal</b> und drück <kbd>↩</kbd>.</p>
+          </div>
+          <figure class="mock spotlight" aria-hidden="true">
+            <div class="sp-bar"><span class="sp-ico">⌕</span>Terminal</div>
+            <div class="sp-hit"><span class="term-ico">&gt;_</span><b>Terminal</b><small>Programm</small></div>
+          </figure>
+        </li>
+        <li>
+          <div class="step-text">
+            <h4>Befehl kopieren und einfügen</h4>
+            <p>Kopier die Zeile, füg sie mit <kbd>⌘</kbd> + <kbd>V</kbd> ins Terminal ein und drück <kbd>↩</kbd>.</p>
+            <div class="cmd">
+              <code id="cmd">curl -fsSL https://slateclient.pro/mac/install.sh | sh</code>
+              <button class="btn small primary" type="button" id="copy">Kopieren</button>
+            </div>
+            <p class="hint">Das Skript lädt den Launcher von unserer GitHub-Seite und legt ihn in den Ordner <b>Programme</b>. <a href="install.sh" target="_blank" rel="noopener">Skript ansehen</a></p>
+          </div>
+          <figure class="mock window term" aria-hidden="true">
+            <div class="titlebar"><i></i><i></i><i></i><span>Terminal</span></div>
+            <pre><span class="p">~ %</span> curl -fsSL https://slateclient.pro/mac/install.sh | sh
+<span class="ok">==&gt;</span> Lade Slate Launcher herunter …
+######################################## 100,0%
+<span class="ok">==&gt;</span> Entpacke …
+<span class="ok">==&gt;</span> Fertig! Slate Launcher liegt in /Applications.</pre>
+          </figure>
+        </li>
+        <li>
+          <div class="step-text">
+            <h4>Fertig</h4>
+            <p>Der Launcher startet von selbst. Ab jetzt findest du ihn im Launchpad und im Ordner Programme. Updates holt er sich automatisch.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============================================== Weg 2: Datei -->
+    <section class="mac-way" id="datei" aria-labelledby="d-title">
+      <div class="way-head">
+        <span class="mono">Weg 2</span>
+        <h3 id="d-title">Datei herunterladen</h3>
+      </div>
+
+      <ol class="steps">
+        <li>
+          <div class="step-text">
+            <h4>Launcher herunterladen</h4>
+            <p>Lad die Datei herunter und öffne sie per Doppelklick aus deinem Downloads-Ordner.</p>
+            <a class="btn primary" href="https://github.com/ansgorSW/SlateClient/releases/latest/download/Slate-Launcher-mac.dmg">
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 2v8m0 0 3.2-3.2M8 10 4.8 6.8M2.5 13.5h11"/></svg>
+              Slate-Launcher-mac.dmg
+            </a>
+          </div>
+        </li>
+        <li>
+          <div class="step-text">
+            <h4>In „Programme“ ziehen</h4>
+            <p>Zieh im geöffneten Fenster das Slate-Symbol auf den Ordner <b>Programme</b>.</p>
+          </div>
+          <figure class="mock window dmg" aria-hidden="true">
+            <div class="titlebar"><i></i><i></i><i></i><span>Slate Launcher</span></div>
+            <div class="dmg-body">
+              <div class="icon app"><img src="../assets/slate-icon.png" alt=""><span>Slate Launcher</span></div>
+              <div class="arrow">→</div>
+              <div class="icon folder"><b></b><span>Programme</span></div>
+            </div>
+          </figure>
+        </li>
+        <li>
+          <div class="step-text">
+            <h4>Launcher öffnen, Meldung schließen</h4>
+            <p>Öffne Slate aus dem Ordner Programme. macOS meldet beim ersten Mal, dass es den Entwickler nicht überprüfen konnte. Klick auf <b>Fertig</b>, nicht auf „In den Papierkorb legen“.</p>
+            <p class="hint">Die Meldung kommt, weil Slate (noch) nicht bei Apple registriert ist. Sie erscheint nur ein einziges Mal.</p>
+          </div>
+          <figure class="mock dialog" aria-hidden="true">
+            <div class="d-ico">!</div>
+            <b>„Slate Launcher“ wurde nicht geöffnet</b>
+            <p>Apple konnte nicht überprüfen, ob „Slate Launcher“ frei von Schadsoftware ist, die deinen Mac schädigen oder deine Privatsphäre gefährden könnte.</p>
+            <div class="d-btns"><span>In den Papierkorb legen</span><span class="hl">Fertig</span></div>
+          </figure>
+        </li>
+        <li>
+          <div class="step-text">
+            <h4>In den Einstellungen freigeben</h4>
+            <p>Öffne <b>Systemeinstellungen</b> → <b>Datenschutz &amp; Sicherheit</b> und scroll ganz nach unten zu „Sicherheit“. Klick dort neben dem Hinweis zu Slate auf <b>Dennoch öffnen</b>.</p>
+          </div>
+          <figure class="mock window settings" aria-hidden="true">
+            <div class="titlebar"><i></i><i></i><i></i><span>Datenschutz &amp; Sicherheit</span></div>
+            <div class="set-body">
+              <small>Sicherheit</small>
+              <div class="set-row"><span>Apps erlauben von</span><em>App Store &amp; bekannte Entwickler</em></div>
+              <div class="set-row"><span>„Slate Launcher“ wurde blockiert, um deinen Mac zu schützen.</span><em class="hl">Dennoch öffnen</em></div>
+            </div>
+          </figure>
+        </li>
+        <li>
+          <div class="step-text">
+            <h4>Bestätigen</h4>
+            <p>Klick nochmal auf <b>Dennoch öffnen</b> und bestätige mit Passwort oder Touch ID. Ab jetzt startet Slate ganz normal, auch nach Updates.</p>
+          </div>
+          <figure class="mock dialog" aria-hidden="true">
+            <div class="d-ico">!</div>
+            <b>„Slate Launcher“ öffnen?</b>
+            <p>Öffne diese App nur, wenn du sicher bist, dass sie aus einer vertrauenswürdigen Quelle stammt.</p>
+            <div class="d-btns"><span>Abbrechen</span><span class="hl">Dennoch öffnen</span></div>
+          </figure>
+        </li>
+      </ol>
+    </section>
+
+    <p class="mock-note mono">Die Bilder sind nachgestellt und können je nach macOS-Version etwas anders aussehen. Hängst du fest? Frag auf unserem <a href="https://discord.gg/98r9x637jv" target="_blank" rel="noopener">Discord</a>.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 Slate Client · Kein offizielles Minecraft-Produkt. Nicht von Mojang oder Microsoft genehmigt oder mit ihnen verbunden. Mac und macOS sind Marken von Apple Inc.</div>
+    <nav><a href="https://discord.gg/98r9x637jv" target="_blank" rel="noopener">Discord</a><a href="../index.html">Startseite</a></nav>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('copy').addEventListener('click', async (e) => {
+    const b = e.currentTarget, t = document.getElementById('cmd').textContent;
+    try { await navigator.clipboard.writeText(t); b.textContent = 'Kopiert ✓'; }
+    catch { const r = document.createRange(); r.selectNodeContents(document.getElementById('cmd')); getSelection().removeAllRanges(); getSelection().addRange(r); b.textContent = '⌘ + C drücken'; }
+    setTimeout(() => { b.textContent = 'Kopieren'; }, 2200);
+  });
+</script>
+</body>
+</html>
